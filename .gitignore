@@ -1,0 +1,10 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Compilados de Java
+out/
+target/
+
+# Sistema
+.DS_Store
